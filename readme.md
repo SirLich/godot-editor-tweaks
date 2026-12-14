@@ -47,7 +47,15 @@ When you click apply, your change will be compared to the originally value, and 
 
 It's a bit like a multi-edit tool for animations.
 
+## Show/Hide Collision Shapes in Editor
+
+Right click the 2D scene to get access to a 'Collision Visibility' menu option. Here, you can mass hide or mass show all collision shapes. This works by setting the self-modulate of the node, so that it hides the editor preview, without hiding children or disabling the node. Sadly, this also means that in runtime, your choice will continue having an effect. Not much I can do about this, I think. There is also an option for auto-applying your selected visibility on scene change.
+
 # Version History
+
+## 1.7.0
+
+- Added ability to show/hide collision shapes (see right-click context menu of the 2D Scene)
 
 ## 1.6.1 
 
