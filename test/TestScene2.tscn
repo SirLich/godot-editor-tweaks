@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cs7q5a6y6tq3u"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jam16"]
+size = Vector2(459, 327)
+
+[node name="TestScene2" type="Node2D" unique_id=1566495637]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1302375469]
+self_modulate = Color(0, 0, 0, 0)
+position = Vector2(219.5, 153.5)
+shape = SubResource("RectangleShape2D_jam16")
